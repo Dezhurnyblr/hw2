@@ -1,0 +1,43 @@
+app_id,name,genre,developer,release_year,price_usd,positive_rating_pct,metacritic,current_players,is_free,recommendations,steam_url
+730,Counter-Strike 2,Action,Valve,2012,0.0,86.0,,1043842,true,5199112,https://store.steampowered.com/app/730/
+570,Dota 2,Action,Valve,2013,,80.6,90,,true,14375,https://store.steampowered.com/app/570/
+578080,PUBG: BATTLEGROUNDS,Action,PUBG Corporation,2017,0.0,60.5,,,true,1762304,https://store.steampowered.com/app/578080/
+1172470,Apex Legends™,Action,Respawn,2020,0.0,67.7,88,91213,true,1581,https://store.steampowered.com/app/1172470/
+271590,Grand Theft Auto V Legacy,Action,Rockstar North,2015,,87.7,96,82980,false,1889867,https://store.steampowered.com/app/271590/
+440,Team Fortress 2,Action,Valve,2007,0.0,91.0,,60895,true,47591,https://store.steampowered.com/app/440/
+252490,Rust,Action,Facepunch Studios,2018,19.99,86.8,,137626,false,1157140,https://store.steampowered.com/app/252490/
+1245620,ELDEN RING,Action,"FromSoftware, Inc.",2022,,93.1,94,34908,false,825662,https://store.steampowered.com/app/1245620/
+1091500,Cyberpunk 2077,RPG,CD PROJEKT RED,2020,17.99,86.7,,58667,false,875732,https://store.steampowered.com/app/1091500/
+292030,The Witcher 3: Wild Hunt,RPG,CD PROJEKT RED,2015,7.99,96.8,93,21258,false,825430,https://store.steampowered.com/app/292030/
+367520,Hollow Knight,Action,Team Cherry,2017,14.99,96.9,87,9553,false,496861,https://store.steampowered.com/app/367520/
+413150,Stardew Valley,Indie,ConcernedApe,2016,14.99,98.5,89,61151,false,884740,https://store.steampowered.com/app/413150/
+105600,Terraria,Action,Re-Logic,2011,9.99,97.4,83,30824,false,1229219,https://store.steampowered.com/app/105600/
+1145360,Hades,Action,Supergiant Games,2020,24.99,98.0,93,4797,false,284294,https://store.steampowered.com/app/1145360/
+504230,Celeste,Action,Maddy Makes Games Inc.,2018,19.99,,88,2207,false,130045,https://store.steampowered.com/app/504230/
+620,Portal 2,Action,Valve,2011,9.99,,95,2337,false,388483,https://store.steampowered.com/app/620/
+550,Left 4 Dead 2,Action,Valve,2009,9.99,97.5,89,27065,false,809217,https://store.steampowered.com/app/550/
+381210,Dead by Daylight,Action,Behaviour Interactive Inc.,2016,,78.4,,77288,false,677363,https://store.steampowered.com/app/381210/
+739630,Phasmophobia,Action,Kinetic Games,2020,19.99,94.4,,15598,false,681158,https://store.steampowered.com/app/739630/
+892970,Valheim,Action,Iron Gate AB,2021,29.99,94.0,,27013,false,456531,https://store.steampowered.com/app/892970/
+548430,Deep Rock Galactic,Action,Ghost Ship Games,2020,8.99,97.1,85,6553,false,301971,https://store.steampowered.com/app/548430/
+632360,Risk of Rain 2,Action,Hopoo Games,2020,24.99,93.8,85,6132,false,238701,https://store.steampowered.com/app/632360/
+646570,Slay the Spire,Indie,Mega Crit,2019,6.24,97.5,89,6135,false,191919,https://store.steampowered.com/app/646570/
+945360,Among Us,Casual,Innersloth,2018,4.99,92.0,85,11551,false,652995,https://store.steampowered.com/app/945360/
+1097150,Fall Guys,Action,Mediatonic,2020,,81.3,80,764,false,411916,https://store.steampowered.com/app/1097150/
+252950,Rocket League®,Action,Psyonix LLC,2015,,87.7,86,22015,false,435728,https://store.steampowered.com/app/252950/
+289070,Sid Meier’s Civilization® VI,Strategy,Firaxis Games,2016,5.99,86.1,88,35268,false,274623,https://store.steampowered.com/app/289070/
+1086940,Baldur's Gate 3,,Larian Studios,2023,41.99,96.8,96,68343,false,748438,https://store.steampowered.com/app/1086940/
+814380,Sekiro™: Shadows Die Twice - GOTY Edition,Action,"FromSoftware, Inc.",2019,59.99,95.3,88,3779,false,257648,https://store.steampowered.com/app/814380/
+374320,DARK SOULS™ III,Action,"FromSoftware, Inc.",2016,59.99,94.3,89,4789,false,277175,https://store.steampowered.com/app/374320/
+582010,Monster Hunter: World,Action,"CAPCOM Co., Ltd.",2018,7.79,88.8,88,12833,false,319238,https://store.steampowered.com/app/582010/
+2050650,Resident Evil 4,Action,"CAPCOM Co., Ltd.",2023,9.99,97.3,91,11628,false,181264,https://store.steampowered.com/app/2050650/
+1364780,Street Fighter™ 6,Action,"CAPCOM Co., Ltd.",2023,19.99,82.6,92,12946,false,48726,https://store.steampowered.com/app/1364780/
+1778820,TEKKEN 8,Action,Bandai Namco Studios Inc.,2024,39.99,56.2,91,5847,false,46872,https://store.steampowered.com/app/1778820/
+1551360,Forza Horizon 5,Action,Playground Games,2021,59.99,89.2,,5666,false,257416,https://store.steampowered.com/app/1551360/
+244210,Assetto Corsa,Indie,Kunos Simulazioni,2014,19.99,92.8,85,13437,false,134914,https://store.steampowered.com/app/244210/
+227300,Euro Truck Simulator 2,Indie,SCS Software,2012,19.99,97.4,79,42387,false,777279,https://store.steampowered.com/app/227300/
+1250410,Microsoft Flight Simulator (2020) 40th Anniversary Edition,,Asobo Studio,2020,59.99,78.6,91,3600,false,69519,https://store.steampowered.com/app/1250410/
+1085660,Destiny 2,Action,Bungie,2019,0.0,78.5,83,42139,true,139079,https://store.steampowered.com/app/1085660/
+230410,Warframe,Action,Digital Extremes,2013,0.0,87.8,69,63195,true,2881,https://store.steampowered.com/app/230410/
+730,Counter-Strike 2,Action,Valve,2012,0.0,86.0,,1043842,true,5199112,https://store.steampowered.com/app/730/
+570,Dota 2,Action,Valve,2013,,80.6,90,,true,14375,https://store.steampowered.com/app/570/
